@@ -1,0 +1,66 @@
+{
+  "checks": {
+    "https://diantus.mooo.com/": {
+      "alerted": false,
+      "fails": 0,
+      "last_detail": "200",
+      "last_ms": 161
+    },
+    "https://diantus.mooo.com/calc/": {
+      "alerted": false,
+      "fails": 0,
+      "last_detail": "200",
+      "last_ms": 22
+    },
+    "https://diantus.mooo.com/caleido/": {
+      "alerted": false,
+      "fails": 0,
+      "last_detail": "200",
+      "last_ms": 22
+    },
+    "https://diantus.mooo.com/den/": {
+      "alerted": false,
+      "fails": 0,
+      "last_detail": "200",
+      "last_ms": 24
+    },
+    "https://diantus.mooo.com/learn/": {
+      "alerted": false,
+      "fails": 0,
+      "last_detail": "200",
+      "last_ms": 24
+    },
+    "https://diantus.mooo.com/limits/": {
+      "alerted": false,
+      "fails": 0,
+      "last_detail": "401",
+      "last_ms": 22
+    },
+    "https://diantus.mooo.com/svadba/": {
+      "alerted": false,
+      "fails": 0,
+      "last_detail": "200",
+      "last_ms": 1159
+    },
+    "https://diantus.mooo.com/svadba/api/stats": {
+      "alerted": false,
+      "fails": 0,
+      "last_detail": "200",
+      "last_ms": 23
+    },
+    "https://diantus.mooo.com/triage/": {
+      "alerted": false,
+      "fails": 0,
+      "last_detail": "401",
+      "last_ms": 20
+    },
+    "https://tfportfolio.mooo.com/": {
+      "alerted": false,
+      "fails": 0,
+      "last_detail": "200",
+      "last_ms": 1158
+    }
+  },
+  "heartbeat": "2026-12-18T18:42:24+00:00",
+  "updated": "2026-12-18T18:42:24+00:00"
+}

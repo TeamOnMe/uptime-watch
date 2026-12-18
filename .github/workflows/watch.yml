@@ -1,0 +1,45 @@
+name: Uptime monitor
+
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+    inputs:
+      test_message:
+        description: 'Отправить тестовое сообщение в Telegram'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: uptime-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check sites
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TEST_MESSAGE: ${{ inputs.test_message }}
+        run: python3 monitor.py
+
+      - name: Save state
+        run: |
+          if git diff --quiet -- state.json && [ -z "$(git status --porcelain -- state.json)" ]; then
+            echo "state unchanged"
+          else
+            git config user.name "uptime-watch"
+            git config user.email "uptime-watch@users.noreply.github.com"
+            git add state.json
+            git commit -m "state $(date -u +%FT%TZ)"
+            git push
+          fi
