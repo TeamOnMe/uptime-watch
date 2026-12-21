@@ -20,7 +20,6 @@ URLS = [
     ("Калейд", "https://diantus.mooo.com/caleido/", (200,)),
     ("Свадьба", "https://diantus.mooo.com/svadba/", (200,)),
     ("Свадьба · форма ответов", "https://diantus.mooo.com/svadba/api/stats", (200,)),
-    ("Наш день", "https://diantus.mooo.com/den/", (200,)),
     ("Обучение", "https://diantus.mooo.com/learn/", (200,)),
     ("Калькулятор", "https://diantus.mooo.com/calc/", (200,)),
     ("Портфолио", "https://tfportfolio.mooo.com/", (200,)),
